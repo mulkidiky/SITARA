@@ -1,0 +1,6 @@
+{
+  "name": "Tabungan Pesantren Salafiyah Syafi'iyah",
+  "description": "Sistem informasi tabungan santri Pondok Pesantren Salafiyah Syafi'iyah Jatisono Gajah Demak dilengkapi dengan fitur spreadsheet interaktif, laporan transaksi, cetak kuitansi, dan visualisasi keuangan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
